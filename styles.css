@@ -210,16 +210,15 @@ nav ul a:hover { color: var(--accent); }
 
 .hero-name {
   font-family: var(--font-head);
-  font-size: clamp(2.2rem, 11vw, 8rem);
+  font-size: clamp(1.6rem, 7.5vw, 6rem);
   font-weight: 800;
-  line-height: .95;
-  letter-spacing: -.03em;
+  line-height: 1.1;
+  letter-spacing: -.02em;
   margin-bottom: 1.5rem;
   animation: fadeUp .6s .1s ease both;
-  word-break: break-word;
-  max-width: 100%;
+  white-space: nowrap;
 }
-.hero-name .outline { color: transparent; -webkit-text-stroke: 1px rgba(255,255,255,.45); }
+.hero-name .outline { color: var(--accent); }
 .hero-name .accent  { color: var(--accent); }
 
 .hero-desc {
